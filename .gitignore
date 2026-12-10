@@ -8,3 +8,6 @@ results/round2/
 
 # 실행 로그
 *.log
+
+# 영상 원본
+video/

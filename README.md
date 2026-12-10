@@ -1,5 +1,9 @@
 # 고객별 위키 트리 기반 문의 분류·답변 초안 에이전트 (과제 02 MVP)
 
+- **데모 (저장된 실행 결과 뷰어)**: https://th031107.github.io/ensapia-cs-wiki-agent/
+  - 문의 5건 × 2회 실제 실행 결과를 검색 → 분류 → 초안 → 검사 → 검수 카드 순서로 볼 수 있습니다. 페이지는 LLM을 호출하지 않으며, 실시간 실행은 `node demo.js`로 합니다.
+- **시연 영상**: https://youtu.be/2A1TEnkAgpY
+
 ## 1. 문제 정의
 
 고객지원 담당자가 반복 문의 고객의 티켓을 처리할 때, FAQ 수준의 고정 답변으로는 해결되지 않는 개인별 문의(결제·보상·제재·이전 상담)에 대해 **그 고객의 과거 이력**을 보고 **운영 정책과 이전 답변과의 일관성**을 기준으로 판단해야 한다. 이 에이전트는 고객별 위키 트리에 근거가 있는 사실만으로 분류와 답변 초안을 만들고, 판단이 애매하거나 위험한 건은 상담원 검수로 넘긴다.
@@ -193,4 +197,6 @@ node demo.js C003 --retrieval tree
 | `flow.md` | 처리 흐름도 |
 | `wiki/`, `wiki_large/` | 고객별 위키 트리 (자동 생성), 확장 실험용 가상 위키 |
 | `results/` | 최종 결과: `summary.md`, `tree_compare.md`, `scale_test.md`, 건별 결과 JSON |
+| `docs/index.html` | GitHub Pages 데모: 저장된 결과 뷰어 (빌드 결과물) |
+| `scripts/build-viewer.js`, `scripts/viewer.template.html` | 뷰어 빌드: `node scripts/build-viewer.js` (결과 JSON을 페이지 안에 데이터로 넣음) |
 | `CHANGELOG.md` | 변경 내역 |

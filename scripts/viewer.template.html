@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>고객별 위키 트리 문의 답변 에이전트 — 결과 뷰어</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #1d2230; --muted: #5b6375; --line: #e2e5eb;
+    --accent: #2f5bd3; --accent-soft: #eaf0ff;
+    --ok: #18794e; --ok-soft: #e6f4ec; --warn: #a35200; --warn-soft: #fff1e0;
+    --bad: #b42318; --bad-soft: #fdecea; --exc: #6941c6; --exc-soft: #f1ecfd;
+    --mono: ui-monospace, SFMono-Regular, Consolas, "D2Coding", monospace;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px 48px; }
+  header.top { background: #1d2230; color: #fff; }
+  header.top .wrap { padding-top: 18px; padding-bottom: 18px; }
+  .notice { display: inline-block; background: #ffd666; color: #3a2a00; font-weight: 700; font-size: 13px; padding: 4px 10px; border-radius: 6px; }
+  .notice code { background: rgba(0,0,0,.08); color: inherit; }
+  h1 { font-size: 21px; margin: 10px 0 4px; line-height: 1.35; }
+  header.top p { margin: 0; color: #c9cfdb; font-size: 13.5px; }
+  header.top a { color: #9cc0ff; }
+  h2 { font-size: 18px; margin: 32px 0 10px; }
+  h3 { font-size: 15px; margin: 18px 0 6px; }
+  code { font-family: var(--mono); font-size: .88em; background: #eef0f4; padding: 1px 5px; border-radius: 4px; }
+  .muted { color: var(--muted); font-size: 13px; }
+
+  /* 선택 */
+  .picker { position: sticky; top: 0; z-index: 5; background: rgba(246,247,249,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); margin: 0 -16px; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; }
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+  .seg button { border: 0; background: transparent; padding: 7px 12px; font: inherit; font-size: 14px; cursor: pointer; color: var(--ink); min-height: 36px; }
+  .seg button + button { border-left: 1px solid var(--line); }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; font-weight: 600; }
+  .seg button small { display: block; font-size: 11px; opacity: .8; font-weight: 400; line-height: 1.2; }
+  .picker .label { font-size: 12px; color: var(--muted); margin-right: -6px; }
+  .picker .spacer { flex: 1; }
+  .linkbtn { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 6px 10px; font: inherit; font-size: 13px; cursor: pointer; min-height: 36px; }
+
+  /* 문의 */
+  .inquiry { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-top: 16px; }
+  .inquiry .meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); }
+  .inquiry blockquote { margin: 10px 0 0; font-size: 17px; font-weight: 600; border-left: 4px solid var(--accent); padding: 2px 0 2px 12px; }
+
+  /* 단계 */
+  details.step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; margin-top: 12px; }
+  details.step > summary { list-style: none; cursor: pointer; padding: 13px 18px; display: flex; gap: 10px; align-items: center; font-weight: 700; }
+  details.step > summary::-webkit-details-marker { display: none; }
+  details.step > summary::after { content: "▾"; margin-left: auto; color: var(--muted); transition: transform .15s; }
+  details.step:not([open]) > summary::after { transform: rotate(-90deg); }
+  details.step > summary .num { flex: none; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; display: grid; place-items: center; font-size: 13px; }
+  details.step > summary .sum { font-weight: 400; font-size: 13px; color: var(--muted); }
+  .body { padding: 0 18px 16px; border-top: 1px solid var(--line); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  /* 표 */
+  .tbl { width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 8px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  th, td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f3f6; font-weight: 600; white-space: nowrap; }
+  td.c, th.c { text-align: center; }
+  .wide table { min-width: 640px; }
+
+  /* 배지 */
+  .b { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; line-height: 1.6; }
+  .b.ok { background: var(--ok-soft); color: var(--ok); }
+  .b.warn { background: var(--warn-soft); color: var(--warn); }
+  .b.bad { background: var(--bad-soft); color: var(--bad); }
+  .b.exc { background: var(--exc-soft); color: var(--exc); }
+  .b.neu { background: #eef0f4; color: var(--muted); }
+  .ref { display: inline-block; font-family: var(--mono); font-size: 12px; background: var(--accent-soft); color: var(--accent); padding: 0 6px; border-radius: 4px; margin: 1px 2px 1px 0; white-space: nowrap; }
+
+  /* 초안 */
+  .draft { font-size: 15.5px; line-height: 1.85; background: #fbfcfe; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; white-space: pre-wrap; }
+  .cite { background: var(--accent-soft); color: var(--accent); border-radius: 4px; padding: 0 3px; font-size: 13px; font-family: var(--mono); white-space: normal; }
+
+  /* 카드 */
+  .rcard { border: 2px solid var(--warn); border-radius: 12px; overflow: hidden; }
+  .rcard.pass { border-color: var(--ok); }
+  .rcard .hd { background: var(--warn-soft); color: var(--warn); font-weight: 800; padding: 10px 14px; font-size: 16px; }
+  .rcard.pass .hd { background: var(--ok-soft); color: var(--ok); }
+  .rcard .sec { padding: 10px 14px; border-top: 1px solid var(--line); }
+  .rcard ol, .rcard ul { margin: 4px 0; padding-left: 20px; }
+  .rcard li { margin: 6px 0; }
+  .chk { list-style: none; padding-left: 0 !important; }
+  .chk li { display: grid; grid-template-columns: 22px 1fr; gap: 4px; }
+  .chk li::before { content: "☐"; font-size: 16px; line-height: 1.5; }
+  .then { color: var(--muted); font-size: 13.5px; }
+  .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .opt { border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; font-size: 13.5px; flex: 1 1 200px; }
+  .opt b { display: block; }
+
+  ul.plain { margin: 6px 0; padding-left: 18px; }
+  ul.plain li { margin: 3px 0; }
+  .kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; font-size: 14px; margin: 8px 0; }
+  .kv dt { color: var(--muted); }
+  .kv dd { margin: 0; }
+  .callout { background: #f7f8fb; border-left: 3px solid var(--line); padding: 8px 12px; font-size: 13.5px; margin: 8px 0; border-radius: 0 6px 6px 0; }
+
+  .reports { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 4px 18px 16px; margin-top: 12px; }
+  .reports td:first-child { white-space: nowrap; }
+  .reports ul { font-size: 13px; color: var(--muted); padding-left: 18px; }
+  footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 720px) {
+    body { font-size: 14.5px; }
+    h1 { font-size: 18px; }
+    .grid2 { grid-template-columns: 1fr; gap: 4px; }
+    details.step > summary { padding: 12px 14px; flex-wrap: wrap; }
+    details.step > summary .sum { flex-basis: 100%; order: 3; padding-left: 36px; }
+    details.step > summary::after { order: 2; }
+    .body { padding: 0 14px 14px; }
+    .inquiry { padding: 14px; }
+    .inquiry blockquote { font-size: 16px; }
+    .seg button { padding: 7px 10px; }
+    .picker .spacer { display: none; }
+    .kv { grid-template-columns: 1fr; gap: 0; }
+    .kv dd { margin-bottom: 6px; }
+    /* 단계 안의 좁은 표는 카드형으로 */
+    table.stack thead { display: none; }
+    table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: 100%; }
+    table.stack tr { border-bottom: 1px solid var(--line); padding: 6px 0; }
+    table.stack td { border: 0; padding: 2px 0; }
+    table.stack td[data-k]::before { content: attr(data-k) " · "; color: var(--muted); font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="notice">저장된 실제 실행 결과 뷰어 — 실시간 실행은 저장소의 <code>node demo.js</code></span>
+    <h1>고객별 위키 트리 기반 문의 분류·답변 초안 에이전트</h1>
+    <p>과제 02 MVP · 문의 5건 × 2회 실행한 결과 JSON을 그대로 보여 줍니다 (이 페이지는 LLM을 호출하지 않습니다) ·
+      <a href="https://github.com/TH031107/ensapia-cs-wiki-agent">GitHub 저장소</a></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <nav class="picker" aria-label="문의 선택">
+    <span class="label">문의</span>
+    <div class="seg" id="caseSeg" role="group"></div>
+    <span class="label">회차</span>
+    <div class="seg" id="runSeg" role="group"></div>
+    <span class="spacer"></span>
+    <button class="linkbtn" id="toggleAll" type="button">모두 접기</button>
+  </nav>
+
+  <section id="view"></section>
+
+  <h2 id="results">결과 요약 <span class="muted">(results/summary.md)</span></h2>
+  <div class="reports" id="summary"></div>
+
+  <h2 id="scale">확장성 실험 <span class="muted">(results/scale_test.md)</span></h2>
+  <div class="reports" id="scaleBox"></div>
+
+  <footer id="foot"></footer>
+</main>
+
+<script>
+const DATA = /*__DATA__*/null;
+
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const refs = (a) => (a && a.length ? a.map((x) => `<span class="ref">${esc(x)}</span>`).join('') : '<span class="muted">없음</span>');
+const yn = (b) => (b ? '필요' : '불필요');
+const STATUS = { '통과': 'ok', '경고': 'warn', '예외': 'exc', '일치': 'ok', '불일치': 'bad' };
+const badge = (s, cls) => `<span class="b ${cls || STATUS[s] || 'neu'}">${esc(s)}</span>`;
+const fmtVal = (v) => (typeof v === 'boolean' ? (v ? '필요' : '불필요') : v);
+
+/** 초안 안의 [ … ] 근거 표기를 강조 */
+const citeHtml = (t) => esc(t).replace(/\[([^\[\]]+)\]/g, '<span class="cite">[$1]</span>');
+
+/** 아주 작은 마크다운 변환: 표, 목록(들여쓰기 1단), `code`, <br> */
+function md(src) {
+  const inline = (s) => esc(s).replace(/&lt;br&gt;/g, '<br>').replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+  const lines = src.split('\n');
+  let out = '', i = 0;
+  while (i < lines.length) {
+    const l = lines[i];
+    if (l.startsWith('|')) {
+      const rows = [];
+      while (i < lines.length && lines[i].startsWith('|')) rows.push(lines[i++]);
+      const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      const head = cells(rows[0]);
+      const body = rows.slice(2).map(cells);
+      out += `<div class="tbl wide"><table><thead><tr>${head.map((h) => `<th>${inline(h)}</th>`).join('')}</tr></thead><tbody>` +
+        body.map((r) => `<tr>${r.map((c, k) => `<td${k ? '' : ' style="font-weight:600"'}>${inline(c)}</td>`).join('')}</tr>`).join('') + '</tbody></table></div>';
+      continue;
+    }
+    if (/^\s*- /.test(l)) {
+      let html = '<ul>';
+      while (i < lines.length && /^\s*- /.test(lines[i])) {
+        const sub = /^\s{2,}- /.test(lines[i]);
+        html += `<li${sub ? ' style="margin-left:18px;list-style:circle"' : ''}>${inline(lines[i].replace(/^\s*- /, ''))}</li>`;
+        i++;
+      }
+      out += html + '</ul>';
+      continue;
+    }
+    if (l.trim()) out += `<p>${inline(l)}</p>`;
+    i++;
+  }
+  return out;
+}
+
+const state = { case: 'C003', run: 1, open: true };
+
+function runOf() { return DATA.runs.find((r) => r.case_id === state.case && r.run === state.run); }
+
+function renderPicker() {
+  const cases = [...new Set(DATA.runs.map((r) => r.case_id))];
+  document.getElementById('caseSeg').innerHTML = cases.map((id) => {
+    const r = DATA.runs.find((x) => x.case_id === id);
+    return `<button type="button" data-case="${id}" aria-pressed="${id === state.case}">${id}<small>${esc(r.classification.subcategory)}</small></button>`;
+  }).join('');
+  const runs = DATA.runs.filter((r) => r.case_id === state.case).map((r) => r.run);
+  document.getElementById('runSeg').innerHTML = runs.map((n) => `<button type="button" data-run="${n}" aria-pressed="${n === state.run}">${n}회</button>`).join('');
+}
+
+function step(n, title, sum, body) {
+  return `<details class="step"${state.open ? ' open' : ''}><summary><span class="num">${n}</span><span>${title}</span><span class="sum">${sum}</span></summary><div class="body">${body}</div></details>`;
+}
+
+function renderRun() {
+  const r = runOf();
+  const c = r.classification;
+  const s = r.score;
+
+  // 문의
+  const inquiry = `<div class="inquiry">
+    <div class="meta"><span><b>${esc(r.case_id)}</b> · ${r.run}회차</span><span>고객 UID ${esc(r.customer && r.customer.uid)}</span><span>접수 ${esc(r.received_at)}</span><span>실행 ${esc(r.ran_at.slice(0, 16).replace('T', ' '))} UTC</span></div>
+    <blockquote>${esc(r.inquiry)}</blockquote></div>`;
+
+  // ① 검색
+  const wikiRows = r.retrieval.wiki_nodes.map((w) => `<tr><td data-k="ID">${w.id ? `<span class="ref">${esc(w.id)}</span>` : "<span class=\"muted\">—</span>"}</td><td data-k="기록">${esc(w.text)}</td><td data-k="검색 이유" class="muted">${esc(w.reason)}</td></tr>`).join('');
+  const polRows = r.retrieval.policies.map((p) => `<tr><td data-k="조항"><span class="ref">${esc(p.ref)}</span></td><td data-k="내용">${esc(p.text)}</td><td data-k="검색 이유" class="muted">${esc(p.reason)}</td></tr>`).join('');
+  const s1 = step('①', '검색된 위키 노드·정책 조항', `의도: ${esc(r.retrieval.intents.join(', '))} · 위키 ${r.retrieval.wiki_nodes.length}건 · 조항 ${r.retrieval.policies.length}개`,
+    `<h3>고객 위키 노드</h3><div class="tbl"><table class="stack"><thead><tr><th>ID</th><th>기록</th><th>검색 이유</th></tr></thead><tbody>${wikiRows || '<tr><td colspan="3" class="muted">없음</td></tr>'}</tbody></table></div>
+     <h3>정책 조항 (policies.md)</h3><div class="tbl"><table class="stack"><thead><tr><th>조항</th><th>내용</th><th>검색 이유</th></tr></thead><tbody>${polRows}</tbody></table></div>`);
+
+  // ② 분류
+  const clsRows = s.classification.map((f) => `<tr><td data-k="항목">${esc(f.field)}</td><td data-k="에이전트">${esc(fmtVal(f.actual))}</td><td data-k="기대값">${esc(fmtVal(f.expected))}</td><td data-k="일치" class="c">${badge(f.match)}</td></tr>`).join('');
+  const s2 = step('②', '분류와 승인 근거 조항', `${esc(c.category)} / ${esc(c.subcategory)} · 처리: ${esc(c.action)} · 상담원 승인 ${yn(c.requires_agent_approval)} · ${badge(s.summary.classification, s.summary.classification.startsWith('4/') ? 'ok' : 'warn')}`,
+    `<dl class="kv">
+      <dt>유형 / 세부유형</dt><dd>${esc(c.category)} / ${esc(c.subcategory)}</dd>
+      <dt>긴급도</dt><dd>${esc(c.urgency)}</dd>
+      <dt>처리</dt><dd>${esc(c.action)}</dd>
+      <dt>플래그</dt><dd>${(c.flags || []).map((f) => badge(f, 'neu')).join(' ') || '<span class="muted">없음</span>'}</dd>
+      <dt>상담원 승인</dt><dd><b>${yn(c.requires_agent_approval)}</b> · 근거 ${refs(c.approval_basis)}</dd>
+    </dl>
+    <div class="callout"><b>분류 이유</b> — ${citeHtml(c.reason)}</div>
+    ${(r.adjustments || []).length ? `<div class="callout">코드 보정: ${esc(r.adjustments.join(' / '))}</div>` : ''}
+    <h3>기대값과 비교 <span class="muted">(평가용 — 기대값은 LLM에 넣지 않음)</span></h3>
+    <div class="tbl"><table class="stack"><thead><tr><th>항목</th><th>에이전트</th><th>기대값</th><th class="c">일치</th></tr></thead><tbody>${clsRows}</tbody></table></div>`);
+
+  // ③ 초안
+  const ev = s.evidence;
+  const s3 = step('③', '근거 달린 답변 초안', `위키 근거 누락 ${ev.wiki.missing.length} · 정책 근거 누락 ${ev.policy.missing.length}`,
+    `<div class="draft">${citeHtml(r.draft)}</div>
+    <dl class="kv">
+      <dt>인용한 위키 ID</dt><dd>${refs(ev.wiki.cited)}</dd>
+      <dt>인용한 정책 조항</dt><dd>${refs(ev.policy.cited)}</dd>
+      <dt>기대 근거 중 누락</dt><dd>위키 ${refs(ev.wiki.missing)} · 정책 ${refs(ev.policy.missing)}</dd>
+    </dl>`);
+
+  // ④ 검사
+  const ruleRows = r.rules.map((x) => `<tr><td data-k="조항"><span class="ref">${esc(x.rule)}</span></td><td data-k="검사">${esc(x.name)}</td><td data-k="결과" class="c">${badge(x.status)}</td><td data-k="내용" class="muted">${(x.reasons || []).map(esc).join('<br>')}</td></tr>`).join('');
+  const nPass = r.rules.filter((x) => x.status === '통과').length;
+  const v = r.conflict;
+  const cites = (v.policy_citation_check || []).map((p) => `<tr><td data-k="조항"><span class="ref">${esc(p.ref)}</span></td><td data-k="초안 문장">${esc(p.sentence)}</td><td data-k="적절" class="c">${badge(p.appropriate ? '적절' : '부적절', p.appropriate ? 'ok' : 'bad')}</td><td data-k="이유" class="muted">${esc(p.reason)}</td></tr>`).join('');
+  const L = r.link;
+  const prio = (r.priority && r.priority.applied) || [];
+  const s4 = step('④', '규칙 검사·충돌 검사', `규칙 ${nPass}/${r.rules.length} 통과 · 충돌 ${v.claim_conflicts_with_prior ? '감지' : '없음'} · 조항 연결 ${L.ok ? '○' : '✕'}`,
+    `<h3>규칙 검사 (코드)</h3>
+    <div class="tbl"><table class="stack"><thead><tr><th>조항</th><th>검사</th><th class="c">결과</th><th>내용</th></tr></thead><tbody>${ruleRows}</tbody></table></div>
+    ${(r.imminent || []).length ? `<div class="callout"><b>임박 기한</b> — ${r.imminent.map((d) => `${esc(d.what)} ${esc(d.date)} (D-${d.days}) <span class="ref">${esc(d.id)}</span><span class="ref">${esc(d.policy)}</span>`).join(' · ')}</div>` : ''}
+    <h3>충돌·정책 인용 검사 (LLM) ${badge(v.status)}</h3>
+    <dl class="kv">
+      <dt>고객 주장</dt><dd>${esc(v.customer_claim || '없음')}</dd>
+      <dt>대조한 이전 답변</dt><dd>${v.prior_answer_ref ? `<span class="ref">${esc(v.prior_answer_ref)}</span>` : '<span class="muted">없음</span>'}</dd>
+      <dt>주장과 이전 답변 충돌</dt><dd>${v.claim_conflicts_with_prior ? badge('충돌 감지', 'warn') : badge('충돌 없음', 'ok')}</dd>
+      <dt>초안이 이전 답변과 모순</dt><dd>${v.draft_contradicts_prior ? badge('모순', 'bad') : badge('아니오', 'ok')}</dd>
+      <dt>판단 근거 조항 (LLM)</dt><dd>${refs(v.conflict_policy_basis)}</dd>
+    </dl>
+    <div class="callout">${esc(v.explanation)}</div>
+    <div class="tbl"><table class="stack"><thead><tr><th>조항</th><th>초안 문장</th><th class="c">적절</th><th>이유</th></tr></thead><tbody>${cites || '<tr><td colspan="4" class="muted">없음</td></tr>'}</tbody></table></div>
+    <h3>조항 연결 (코드 판정) ${L.ok ? badge('○ 연결됨', 'ok') : badge('✕ 끊김', 'bad')}</h3>
+    <dl class="kv">
+      <dt>초안 인용</dt><dd>${refs(L.draftRefs)}</dd>
+      <dt>분류 이유</dt><dd>${refs(L.reasonRefs)}</dd>
+      <dt>승인 근거</dt><dd>${refs(L.approval)}</dd>
+      <dt>충돌 판정 근거</dt><dd>${refs(L.conflictBasis)}</dd>
+      <dt>우선순위 적용 (1조 3항)</dt><dd>${prio.length ? prio.map((p) => `<span class="ref">${esc(p.higher)}</span> &gt; <span class="ref">${esc(p.lower)}</span> 순서 ${p.orderOk ? '○' : '✕'} — ${esc(p.situation)}`).join('<br>') : '<span class="muted">없음</span>'}</dd>
+    </dl>
+    ${L.reasons.length ? `<ul class="plain">${L.reasons.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}`);
+
+  // ⑤ 카드
+  const k = r.card;
+  const cardBody = k.required
+    ? `<div class="rcard"><div class="hd">${esc(k.headline)}</div>
+        <div class="sec"><b>사유</b><ol>${k.reasons.map((x) => `<li><b>[${esc(x.type)}]</b> ${esc(x.detail)}<br>${refs(x.basis)}</li>`).join('')}</ol></div>
+        <div class="sec"><b>상담원 확인 항목</b><ul class="chk">${k.checklist.map((x) => `<li><span>${(x.target_ids || []).map((id) => `<span class="ref">${esc(id)}</span>`).join('')} ${esc(x.check)}<br><span class="then">→ ${esc(x.then)}</span> ${refs(x.basis)}</span></li>`).join('')}</ul></div>
+        <div class="sec"><b>선택지</b><div class="opts">${k.options.map((o) => `<div class="opt"><b>( ) ${esc(o.key)}</b>${esc(o.then)}</div>`).join('')}</div></div></div>`
+    : `<div class="rcard pass"><div class="hd">${esc(k.headline || '▶ 검수 사유 없음 — 자동 발송 가능')}</div></div>`;
+  const s5 = step('⑤', '상담원 검수 카드', k.required ? `⏸ 자동 발송 보류 · 사유 ${k.reasons.length}건 · 확인 항목 ${k.checklist.length}건` : '▶ 자동 발송 가능',
+    cardBody + `<p class="muted">저장된 결과에서 다시 만들기: <code>node demo.js --card ${esc(r.case_id)}_run${r.run}</code> (LLM 호출 없음)</p>`);
+
+  document.getElementById('view').innerHTML = inquiry + s1 + s2 + s3 + s4 + s5;
+}
+
+function renderReports() {
+  const R = DATA.reports;
+  document.getElementById('summary').innerHTML =
+    `<p class="muted">최종 라운드: 문의 5건 × 2회 실행. 직전 라운드(round2)와 비교.</p>` +
+    `<h3>이전 라운드 대비</h3>${md(R.round)}<h3>실행별 결과</h3>${md(R.perRun)}<h3>반복 실행 안정성</h3>${md(R.stability)}`;
+  document.getElementById('scaleBox').innerHTML =
+    md(R.scaleMeta.split('\n').filter((l) => !l.includes('결과 파일')).join('\n')) +
+    `<h3>3회 요약</h3>${md(R.scaleSummary)}<h3>회차별 결과</h3>${md(R.scaleRuns)}`;
+  document.getElementById('foot').innerHTML =
+    `데이터: <code>results/C00X_run1·run2.json</code>, <code>results/summary.md</code>, <code>results/scale_test.md</code> · 빌드 ${esc(DATA.built_at.slice(0, 10))} (<code>node scripts/build-viewer.js</code>) · 기준일 ${esc(DATA.reference_date)} · 문의와 고객 이력은 직접 만든 가상 데이터입니다.`;
+}
+
+function render() { renderPicker(); renderRun(); }
+
+document.getElementById('caseSeg').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.case = b.dataset.case; state.run = 1; render(); syncHash();
+});
+document.getElementById('runSeg').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  state.run = Number(b.dataset.run); render(); syncHash();
+});
+document.getElementById('toggleAll').addEventListener('click', (e) => {
+  state.open = !state.open;
+  document.querySelectorAll('details.step').forEach((d) => { d.open = state.open; });
+  e.target.textContent = state.open ? '모두 접기' : '모두 펼치기';
+});
+function syncHash() { history.replaceState(null, '', `#${state.case}-${state.run}`); }
+function fromHash() {
+  const m = /^#(C\d{3})-(\d)$/.exec(location.hash);
+  if (m && DATA.runs.some((r) => r.case_id === m[1] && r.run === Number(m[2]))) { state.case = m[1]; state.run = Number(m[2]); }
+}
+fromHash();
+render();
+renderReports();
+</script>
+</body>
+</html>
