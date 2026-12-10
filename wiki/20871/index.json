@@ -1,0 +1,16 @@
+{
+  "uid": "20871",
+  "branches": {
+    "payments": [],
+    "inquiries": [],
+    "rewards": [
+      {
+        "id": "R-9921",
+        "date": "2026-12-04",
+        "name": "다이아 300",
+        "file": "rewards/R-9921.json"
+      }
+    ],
+    "sanctions": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "31502",
+  "as_of": "2026-12-10",
+  "open_items": [
+    {
+      "id": "P-48210",
+      "branch": "payments",
+      "what": "월정액 이용 중 (~2026-12-19)"
+    }
+  ],
+  "recent_guidance": [
+    {
+      "ticket_id": "T-6107",
+      "date": "2026-12-06",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6106",
+      "date": "2026-12-02",
+      "topic": "로그인 오류",
+      "agent_answer": "앱 재설치 및 캐시 삭제 방법 안내"
+    },
+    {
+      "ticket_id": "T-6105",
+      "date": "2026-11-28",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    }
+  ],
+  "counts": {
+    "payments": 100,
+    "inquiries": 50,
+    "rewards": 0,
+    "sanctions": 0
+  },
+  "other": {
+    "refunds": [
+      {
+        "payment_id": "P-30084",
+        "date": "2026-05-26"
+      },
+      {
+        "payment_id": "P-30069",
+        "date": "2025-07-22"
+      },
+      {
+        "payment_id": "P-30030",
+        "date": "2025-01-25"
+      }
+    ]
+  }
+}

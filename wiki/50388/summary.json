@@ -1,0 +1,19 @@
+{
+  "uid": "50388",
+  "as_of": "2026-12-10",
+  "open_items": [
+    {
+      "id": "P-53560",
+      "branch": "payments",
+      "what": "코스튬 패키지 미사용 (환불 신청 기한 2026-12-11)"
+    }
+  ],
+  "recent_guidance": [],
+  "counts": {
+    "payments": 2,
+    "inquiries": 0,
+    "rewards": 0,
+    "sanctions": 0
+  },
+  "other": {}
+}

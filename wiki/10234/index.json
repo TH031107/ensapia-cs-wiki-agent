@@ -1,0 +1,16 @@
+{
+  "uid": "10234",
+  "branches": {
+    "payments": [
+      {
+        "id": "P-55120",
+        "date": "2026-12-09",
+        "name": "크리스마스 패키지",
+        "file": "payments/P-55120.json"
+      }
+    ],
+    "inquiries": [],
+    "rewards": [],
+    "sanctions": []
+  }
+}

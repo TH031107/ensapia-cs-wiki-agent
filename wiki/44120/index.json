@@ -1,0 +1,29 @@
+{
+  "uid": "44120",
+  "branches": {
+    "payments": [],
+    "inquiries": [
+      {
+        "id": "T-6011",
+        "date": "2026-10-16",
+        "name": "경고 관련 문의",
+        "file": "inquiries/T-6011.json"
+      }
+    ],
+    "rewards": [],
+    "sanctions": [
+      {
+        "id": "S-1102",
+        "date": "2026-10-15",
+        "name": "경고",
+        "file": "sanctions/S-1102.json"
+      },
+      {
+        "id": "S-1388",
+        "date": "2026-12-08",
+        "name": "7일 이용 제한",
+        "file": "sanctions/S-1388.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "uid": "31502",
+  "branches": {
+    "payments": [
+      {
+        "id": "P-48210",
+        "date": "2026-11-20",
+        "name": "월정액",
+        "file": "payments/P-48210.json"
+      }
+    ],
+    "inquiries": [
+      {
+        "id": "T-7730",
+        "date": "2026-11-22",
+        "name": "환불 요청",
+        "file": "inquiries/T-7730.json"
+      }
+    ],
+    "rewards": [],
+    "sanctions": []
+  }
+}

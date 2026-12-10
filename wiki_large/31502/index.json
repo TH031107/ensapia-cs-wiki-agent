@@ -1,0 +1,911 @@
+{
+  "uid": "31502",
+  "branches": {
+    "payments": [
+      {
+        "id": "P-30033",
+        "date": "2025-01-08",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30033.json"
+      },
+      {
+        "id": "P-30060",
+        "date": "2025-01-13",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30060.json"
+      },
+      {
+        "id": "P-30040",
+        "date": "2025-01-19",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30040.json"
+      },
+      {
+        "id": "P-30001",
+        "date": "2025-01-20",
+        "name": "월정액",
+        "file": "payments/P-30001.json"
+      },
+      {
+        "id": "P-30030",
+        "date": "2025-01-23",
+        "name": "다이아 500개",
+        "file": "payments/P-30030.json"
+      },
+      {
+        "id": "P-30049",
+        "date": "2025-01-23",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30049.json"
+      },
+      {
+        "id": "P-30070",
+        "date": "2025-01-27",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30070.json"
+      },
+      {
+        "id": "P-30034",
+        "date": "2025-02-05",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30034.json"
+      },
+      {
+        "id": "P-30045",
+        "date": "2025-02-06",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30045.json"
+      },
+      {
+        "id": "P-30062",
+        "date": "2025-02-07",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30062.json"
+      },
+      {
+        "id": "P-30059",
+        "date": "2025-02-13",
+        "name": "다이아 500개",
+        "file": "payments/P-30059.json"
+      },
+      {
+        "id": "P-30043",
+        "date": "2025-02-15",
+        "name": "다이아 500개",
+        "file": "payments/P-30043.json"
+      },
+      {
+        "id": "P-30002",
+        "date": "2025-02-20",
+        "name": "월정액",
+        "file": "payments/P-30002.json"
+      },
+      {
+        "id": "P-30094",
+        "date": "2025-03-06",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30094.json"
+      },
+      {
+        "id": "P-30067",
+        "date": "2025-03-07",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30067.json"
+      },
+      {
+        "id": "P-30003",
+        "date": "2025-03-20",
+        "name": "월정액",
+        "file": "payments/P-30003.json"
+      },
+      {
+        "id": "P-30073",
+        "date": "2025-04-06",
+        "name": "다이아 500개",
+        "file": "payments/P-30073.json"
+      },
+      {
+        "id": "P-30029",
+        "date": "2025-04-11",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30029.json"
+      },
+      {
+        "id": "P-30076",
+        "date": "2025-04-18",
+        "name": "다이아 500개",
+        "file": "payments/P-30076.json"
+      },
+      {
+        "id": "P-30004",
+        "date": "2025-04-20",
+        "name": "월정액",
+        "file": "payments/P-30004.json"
+      },
+      {
+        "id": "P-30086",
+        "date": "2025-05-10",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30086.json"
+      },
+      {
+        "id": "P-30093",
+        "date": "2025-05-16",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30093.json"
+      },
+      {
+        "id": "P-30005",
+        "date": "2025-05-20",
+        "name": "월정액",
+        "file": "payments/P-30005.json"
+      },
+      {
+        "id": "P-30058",
+        "date": "2025-06-06",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30058.json"
+      },
+      {
+        "id": "P-30080",
+        "date": "2025-06-08",
+        "name": "성장 패키지",
+        "file": "payments/P-30080.json"
+      },
+      {
+        "id": "P-30025",
+        "date": "2025-06-13",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30025.json"
+      },
+      {
+        "id": "P-30006",
+        "date": "2025-06-20",
+        "name": "월정액",
+        "file": "payments/P-30006.json"
+      },
+      {
+        "id": "P-30090",
+        "date": "2025-06-21",
+        "name": "성장 패키지",
+        "file": "payments/P-30090.json"
+      },
+      {
+        "id": "P-30048",
+        "date": "2025-06-22",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30048.json"
+      },
+      {
+        "id": "P-30071",
+        "date": "2025-06-27",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30071.json"
+      },
+      {
+        "id": "P-30065",
+        "date": "2025-07-01",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30065.json"
+      },
+      {
+        "id": "P-30038",
+        "date": "2025-07-03",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30038.json"
+      },
+      {
+        "id": "P-30052",
+        "date": "2025-07-10",
+        "name": "다이아 500개",
+        "file": "payments/P-30052.json"
+      },
+      {
+        "id": "P-30007",
+        "date": "2025-07-20",
+        "name": "월정액",
+        "file": "payments/P-30007.json"
+      },
+      {
+        "id": "P-30069",
+        "date": "2025-07-20",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30069.json"
+      },
+      {
+        "id": "P-30099",
+        "date": "2025-07-24",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30099.json"
+      },
+      {
+        "id": "P-30074",
+        "date": "2025-07-26",
+        "name": "다이아 500개",
+        "file": "payments/P-30074.json"
+      },
+      {
+        "id": "P-30089",
+        "date": "2025-08-07",
+        "name": "성장 패키지",
+        "file": "payments/P-30089.json"
+      },
+      {
+        "id": "P-30039",
+        "date": "2025-08-19",
+        "name": "다이아 500개",
+        "file": "payments/P-30039.json"
+      },
+      {
+        "id": "P-30008",
+        "date": "2025-08-20",
+        "name": "월정액",
+        "file": "payments/P-30008.json"
+      },
+      {
+        "id": "P-30079",
+        "date": "2025-09-01",
+        "name": "성장 패키지",
+        "file": "payments/P-30079.json"
+      },
+      {
+        "id": "P-30035",
+        "date": "2025-09-06",
+        "name": "성장 패키지",
+        "file": "payments/P-30035.json"
+      },
+      {
+        "id": "P-30046",
+        "date": "2025-09-11",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30046.json"
+      },
+      {
+        "id": "P-30024",
+        "date": "2025-09-15",
+        "name": "성장 패키지",
+        "file": "payments/P-30024.json"
+      },
+      {
+        "id": "P-30009",
+        "date": "2025-09-20",
+        "name": "월정액",
+        "file": "payments/P-30009.json"
+      },
+      {
+        "id": "P-30068",
+        "date": "2025-10-03",
+        "name": "성장 패키지",
+        "file": "payments/P-30068.json"
+      },
+      {
+        "id": "P-30036",
+        "date": "2025-10-10",
+        "name": "성장 패키지",
+        "file": "payments/P-30036.json"
+      },
+      {
+        "id": "P-30095",
+        "date": "2025-10-11",
+        "name": "다이아 500개",
+        "file": "payments/P-30095.json"
+      },
+      {
+        "id": "P-30051",
+        "date": "2025-10-16",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30051.json"
+      },
+      {
+        "id": "P-30010",
+        "date": "2025-10-20",
+        "name": "월정액",
+        "file": "payments/P-30010.json"
+      },
+      {
+        "id": "P-30081",
+        "date": "2025-10-27",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30081.json"
+      },
+      {
+        "id": "P-30027",
+        "date": "2025-11-07",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30027.json"
+      },
+      {
+        "id": "P-30032",
+        "date": "2025-11-15",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30032.json"
+      },
+      {
+        "id": "P-30011",
+        "date": "2025-11-20",
+        "name": "월정액",
+        "file": "payments/P-30011.json"
+      },
+      {
+        "id": "P-30042",
+        "date": "2025-11-23",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30042.json"
+      },
+      {
+        "id": "P-30085",
+        "date": "2025-11-24",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30085.json"
+      },
+      {
+        "id": "P-30057",
+        "date": "2025-12-09",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30057.json"
+      },
+      {
+        "id": "P-30012",
+        "date": "2025-12-20",
+        "name": "월정액",
+        "file": "payments/P-30012.json"
+      },
+      {
+        "id": "P-30078",
+        "date": "2025-12-31",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30078.json"
+      },
+      {
+        "id": "P-30075",
+        "date": "2026-01-06",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30075.json"
+      },
+      {
+        "id": "P-30050",
+        "date": "2026-01-08",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30050.json"
+      },
+      {
+        "id": "P-30013",
+        "date": "2026-01-20",
+        "name": "월정액",
+        "file": "payments/P-30013.json"
+      },
+      {
+        "id": "P-30053",
+        "date": "2026-02-12",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30053.json"
+      },
+      {
+        "id": "P-30014",
+        "date": "2026-02-20",
+        "name": "월정액",
+        "file": "payments/P-30014.json"
+      },
+      {
+        "id": "P-30054",
+        "date": "2026-03-05",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30054.json"
+      },
+      {
+        "id": "P-30041",
+        "date": "2026-03-08",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30041.json"
+      },
+      {
+        "id": "P-30031",
+        "date": "2026-03-17",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30031.json"
+      },
+      {
+        "id": "P-30087",
+        "date": "2026-03-19",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30087.json"
+      },
+      {
+        "id": "P-30015",
+        "date": "2026-03-20",
+        "name": "월정액",
+        "file": "payments/P-30015.json"
+      },
+      {
+        "id": "P-30026",
+        "date": "2026-04-16",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30026.json"
+      },
+      {
+        "id": "P-30016",
+        "date": "2026-04-20",
+        "name": "월정액",
+        "file": "payments/P-30016.json"
+      },
+      {
+        "id": "P-30083",
+        "date": "2026-04-26",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30083.json"
+      },
+      {
+        "id": "P-30017",
+        "date": "2026-05-20",
+        "name": "월정액",
+        "file": "payments/P-30017.json"
+      },
+      {
+        "id": "P-30084",
+        "date": "2026-05-24",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30084.json"
+      },
+      {
+        "id": "P-30055",
+        "date": "2026-05-25",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30055.json"
+      },
+      {
+        "id": "P-30063",
+        "date": "2026-05-26",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30063.json"
+      },
+      {
+        "id": "P-30044",
+        "date": "2026-06-01",
+        "name": "성장 패키지",
+        "file": "payments/P-30044.json"
+      },
+      {
+        "id": "P-30018",
+        "date": "2026-06-20",
+        "name": "월정액",
+        "file": "payments/P-30018.json"
+      },
+      {
+        "id": "P-30023",
+        "date": "2026-07-09",
+        "name": "다이아 500개",
+        "file": "payments/P-30023.json"
+      },
+      {
+        "id": "P-30064",
+        "date": "2026-07-18",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30064.json"
+      },
+      {
+        "id": "P-30019",
+        "date": "2026-07-20",
+        "name": "월정액",
+        "file": "payments/P-30019.json"
+      },
+      {
+        "id": "P-30082",
+        "date": "2026-08-01",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30082.json"
+      },
+      {
+        "id": "P-30077",
+        "date": "2026-08-02",
+        "name": "성장 패키지",
+        "file": "payments/P-30077.json"
+      },
+      {
+        "id": "P-30028",
+        "date": "2026-08-18",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30028.json"
+      },
+      {
+        "id": "P-30020",
+        "date": "2026-08-20",
+        "name": "월정액",
+        "file": "payments/P-30020.json"
+      },
+      {
+        "id": "P-30091",
+        "date": "2026-08-26",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30091.json"
+      },
+      {
+        "id": "P-30047",
+        "date": "2026-08-30",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30047.json"
+      },
+      {
+        "id": "P-30092",
+        "date": "2026-09-05",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30092.json"
+      },
+      {
+        "id": "P-30096",
+        "date": "2026-09-09",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30096.json"
+      },
+      {
+        "id": "P-30097",
+        "date": "2026-09-11",
+        "name": "다이아 1,000개",
+        "file": "payments/P-30097.json"
+      },
+      {
+        "id": "P-30066",
+        "date": "2026-09-18",
+        "name": "다이아 500개",
+        "file": "payments/P-30066.json"
+      },
+      {
+        "id": "P-30021",
+        "date": "2026-09-20",
+        "name": "월정액",
+        "file": "payments/P-30021.json"
+      },
+      {
+        "id": "P-30037",
+        "date": "2026-09-20",
+        "name": "성장 패키지",
+        "file": "payments/P-30037.json"
+      },
+      {
+        "id": "P-30061",
+        "date": "2026-09-20",
+        "name": "성장 패키지",
+        "file": "payments/P-30061.json"
+      },
+      {
+        "id": "P-30098",
+        "date": "2026-09-26",
+        "name": "코스튬 패키지",
+        "file": "payments/P-30098.json"
+      },
+      {
+        "id": "P-30072",
+        "date": "2026-10-12",
+        "name": "다이아 500개",
+        "file": "payments/P-30072.json"
+      },
+      {
+        "id": "P-30088",
+        "date": "2026-10-14",
+        "name": "이벤트 뽑기권 10회",
+        "file": "payments/P-30088.json"
+      },
+      {
+        "id": "P-30022",
+        "date": "2026-10-20",
+        "name": "월정액",
+        "file": "payments/P-30022.json"
+      },
+      {
+        "id": "P-30056",
+        "date": "2026-10-23",
+        "name": "성장 패키지",
+        "file": "payments/P-30056.json"
+      },
+      {
+        "id": "P-48210",
+        "date": "2026-11-20",
+        "name": "월정액",
+        "file": "payments/P-48210.json"
+      }
+    ],
+    "inquiries": [
+      {
+        "id": "T-6103",
+        "date": "2025-01-24",
+        "name": "환불 요청",
+        "file": "inquiries/T-6103.json"
+      },
+      {
+        "id": "T-6120",
+        "date": "2025-02-24",
+        "name": "결제 확인",
+        "file": "inquiries/T-6120.json"
+      },
+      {
+        "id": "T-6138",
+        "date": "2025-02-24",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6138.json"
+      },
+      {
+        "id": "T-6122",
+        "date": "2025-02-27",
+        "name": "결제 확인",
+        "file": "inquiries/T-6122.json"
+      },
+      {
+        "id": "T-6129",
+        "date": "2025-03-02",
+        "name": "버그 제보",
+        "file": "inquiries/T-6129.json"
+      },
+      {
+        "id": "T-6146",
+        "date": "2025-03-12",
+        "name": "로그인 오류",
+        "file": "inquiries/T-6146.json"
+      },
+      {
+        "id": "T-6145",
+        "date": "2025-04-05",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6145.json"
+      },
+      {
+        "id": "T-6112",
+        "date": "2025-04-21",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6112.json"
+      },
+      {
+        "id": "T-6121",
+        "date": "2025-06-10",
+        "name": "기기 변경",
+        "file": "inquiries/T-6121.json"
+      },
+      {
+        "id": "T-6139",
+        "date": "2025-06-19",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6139.json"
+      },
+      {
+        "id": "T-6133",
+        "date": "2025-06-24",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6133.json"
+      },
+      {
+        "id": "T-6125",
+        "date": "2025-07-11",
+        "name": "버그 제보",
+        "file": "inquiries/T-6125.json"
+      },
+      {
+        "id": "T-6149",
+        "date": "2025-07-15",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6149.json"
+      },
+      {
+        "id": "T-6102",
+        "date": "2025-07-21",
+        "name": "환불 요청",
+        "file": "inquiries/T-6102.json"
+      },
+      {
+        "id": "T-6110",
+        "date": "2025-07-31",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6110.json"
+      },
+      {
+        "id": "T-6140",
+        "date": "2025-08-07",
+        "name": "결제 확인",
+        "file": "inquiries/T-6140.json"
+      },
+      {
+        "id": "T-6108",
+        "date": "2025-08-14",
+        "name": "버그 제보",
+        "file": "inquiries/T-6108.json"
+      },
+      {
+        "id": "T-6135",
+        "date": "2025-08-22",
+        "name": "계정 연동",
+        "file": "inquiries/T-6135.json"
+      },
+      {
+        "id": "T-6141",
+        "date": "2025-09-02",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6141.json"
+      },
+      {
+        "id": "T-6116",
+        "date": "2025-09-06",
+        "name": "기기 변경",
+        "file": "inquiries/T-6116.json"
+      },
+      {
+        "id": "T-6126",
+        "date": "2025-09-06",
+        "name": "기기 변경",
+        "file": "inquiries/T-6126.json"
+      },
+      {
+        "id": "T-6137",
+        "date": "2025-09-27",
+        "name": "계정 연동",
+        "file": "inquiries/T-6137.json"
+      },
+      {
+        "id": "T-6123",
+        "date": "2025-09-28",
+        "name": "결제 확인",
+        "file": "inquiries/T-6123.json"
+      },
+      {
+        "id": "T-6119",
+        "date": "2025-10-13",
+        "name": "계정 연동",
+        "file": "inquiries/T-6119.json"
+      },
+      {
+        "id": "T-6111",
+        "date": "2025-11-01",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6111.json"
+      },
+      {
+        "id": "T-6115",
+        "date": "2025-11-10",
+        "name": "버그 제보",
+        "file": "inquiries/T-6115.json"
+      },
+      {
+        "id": "T-6117",
+        "date": "2025-12-02",
+        "name": "결제 확인",
+        "file": "inquiries/T-6117.json"
+      },
+      {
+        "id": "T-6148",
+        "date": "2025-12-26",
+        "name": "버그 제보",
+        "file": "inquiries/T-6148.json"
+      },
+      {
+        "id": "T-6124",
+        "date": "2026-02-09",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6124.json"
+      },
+      {
+        "id": "T-6127",
+        "date": "2026-02-10",
+        "name": "버그 제보",
+        "file": "inquiries/T-6127.json"
+      },
+      {
+        "id": "T-6130",
+        "date": "2026-02-10",
+        "name": "기기 변경",
+        "file": "inquiries/T-6130.json"
+      },
+      {
+        "id": "T-6134",
+        "date": "2026-03-09",
+        "name": "로그인 오류",
+        "file": "inquiries/T-6134.json"
+      },
+      {
+        "id": "T-6147",
+        "date": "2026-03-28",
+        "name": "버그 제보",
+        "file": "inquiries/T-6147.json"
+      },
+      {
+        "id": "T-6114",
+        "date": "2026-03-31",
+        "name": "결제 확인",
+        "file": "inquiries/T-6114.json"
+      },
+      {
+        "id": "T-6128",
+        "date": "2026-05-12",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6128.json"
+      },
+      {
+        "id": "T-6101",
+        "date": "2026-05-25",
+        "name": "환불 요청",
+        "file": "inquiries/T-6101.json"
+      },
+      {
+        "id": "T-6143",
+        "date": "2026-05-28",
+        "name": "버그 제보",
+        "file": "inquiries/T-6143.json"
+      },
+      {
+        "id": "T-6109",
+        "date": "2026-06-12",
+        "name": "결제 확인",
+        "file": "inquiries/T-6109.json"
+      },
+      {
+        "id": "T-6113",
+        "date": "2026-06-15",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6113.json"
+      },
+      {
+        "id": "T-6131",
+        "date": "2026-07-05",
+        "name": "기기 변경",
+        "file": "inquiries/T-6131.json"
+      },
+      {
+        "id": "T-6144",
+        "date": "2026-07-20",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6144.json"
+      },
+      {
+        "id": "T-6142",
+        "date": "2026-07-28",
+        "name": "기기 변경",
+        "file": "inquiries/T-6142.json"
+      },
+      {
+        "id": "T-6118",
+        "date": "2026-09-14",
+        "name": "결제 확인",
+        "file": "inquiries/T-6118.json"
+      },
+      {
+        "id": "T-6136",
+        "date": "2026-10-14",
+        "name": "계정 연동",
+        "file": "inquiries/T-6136.json"
+      },
+      {
+        "id": "T-6132",
+        "date": "2026-11-02",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6132.json"
+      },
+      {
+        "id": "T-7730",
+        "date": "2026-11-22",
+        "name": "환불 요청",
+        "file": "inquiries/T-7730.json"
+      },
+      {
+        "id": "T-6104",
+        "date": "2026-11-25",
+        "name": "이벤트 보상 문의",
+        "file": "inquiries/T-6104.json"
+      },
+      {
+        "id": "T-6105",
+        "date": "2026-11-28",
+        "name": "버그 제보",
+        "file": "inquiries/T-6105.json"
+      },
+      {
+        "id": "T-6106",
+        "date": "2026-12-02",
+        "name": "로그인 오류",
+        "file": "inquiries/T-6106.json"
+      },
+      {
+        "id": "T-6107",
+        "date": "2026-12-06",
+        "name": "닉네임 변경",
+        "file": "inquiries/T-6107.json"
+      }
+    ],
+    "rewards": [],
+    "sanctions": []
+  }
+}

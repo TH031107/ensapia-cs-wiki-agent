@@ -1,0 +1,1146 @@
+{
+  "uid": "31502",
+  "payments": [
+    {
+      "id": "P-30033",
+      "datetime": "2025-01-08",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30060",
+      "datetime": "2025-01-13",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30040",
+      "datetime": "2025-01-19",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30001",
+      "datetime": "2025-01-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-02-18"
+    },
+    {
+      "id": "P-30030",
+      "datetime": "2025-01-23",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "환불 완료",
+      "usage": "미사용"
+    },
+    {
+      "id": "P-30049",
+      "datetime": "2025-01-23",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30070",
+      "datetime": "2025-01-27",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30034",
+      "datetime": "2025-02-05",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30045",
+      "datetime": "2025-02-06",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30062",
+      "datetime": "2025-02-07",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30059",
+      "datetime": "2025-02-13",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30043",
+      "datetime": "2025-02-15",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30002",
+      "datetime": "2025-02-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-03-21"
+    },
+    {
+      "id": "P-30094",
+      "datetime": "2025-03-06",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30067",
+      "datetime": "2025-03-07",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30003",
+      "datetime": "2025-03-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-04-18"
+    },
+    {
+      "id": "P-30073",
+      "datetime": "2025-04-06",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30029",
+      "datetime": "2025-04-11",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30076",
+      "datetime": "2025-04-18",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30004",
+      "datetime": "2025-04-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-05-19"
+    },
+    {
+      "id": "P-30086",
+      "datetime": "2025-05-10",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30093",
+      "datetime": "2025-05-16",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30005",
+      "datetime": "2025-05-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-06-18"
+    },
+    {
+      "id": "P-30058",
+      "datetime": "2025-06-06",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30080",
+      "datetime": "2025-06-08",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30025",
+      "datetime": "2025-06-13",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30006",
+      "datetime": "2025-06-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-07-19"
+    },
+    {
+      "id": "P-30090",
+      "datetime": "2025-06-21",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30048",
+      "datetime": "2025-06-22",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30071",
+      "datetime": "2025-06-27",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30065",
+      "datetime": "2025-07-01",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30038",
+      "datetime": "2025-07-03",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30052",
+      "datetime": "2025-07-10",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30007",
+      "datetime": "2025-07-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-08-18"
+    },
+    {
+      "id": "P-30069",
+      "datetime": "2025-07-20",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "환불 완료",
+      "usage": "미사용"
+    },
+    {
+      "id": "P-30099",
+      "datetime": "2025-07-24",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30074",
+      "datetime": "2025-07-26",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30089",
+      "datetime": "2025-08-07",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30039",
+      "datetime": "2025-08-19",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30008",
+      "datetime": "2025-08-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-09-18"
+    },
+    {
+      "id": "P-30079",
+      "datetime": "2025-09-01",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30035",
+      "datetime": "2025-09-06",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30046",
+      "datetime": "2025-09-11",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30024",
+      "datetime": "2025-09-15",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30009",
+      "datetime": "2025-09-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-10-19"
+    },
+    {
+      "id": "P-30068",
+      "datetime": "2025-10-03",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30036",
+      "datetime": "2025-10-10",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30095",
+      "datetime": "2025-10-11",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30051",
+      "datetime": "2025-10-16",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30010",
+      "datetime": "2025-10-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-11-18"
+    },
+    {
+      "id": "P-30081",
+      "datetime": "2025-10-27",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30027",
+      "datetime": "2025-11-07",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30032",
+      "datetime": "2025-11-15",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30011",
+      "datetime": "2025-11-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2025-12-19"
+    },
+    {
+      "id": "P-30042",
+      "datetime": "2025-11-23",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30085",
+      "datetime": "2025-11-24",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30057",
+      "datetime": "2025-12-09",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30012",
+      "datetime": "2025-12-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-01-18"
+    },
+    {
+      "id": "P-30078",
+      "datetime": "2025-12-31",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30075",
+      "datetime": "2026-01-06",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30050",
+      "datetime": "2026-01-08",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30013",
+      "datetime": "2026-01-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-02-18"
+    },
+    {
+      "id": "P-30053",
+      "datetime": "2026-02-12",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30014",
+      "datetime": "2026-02-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-03-21"
+    },
+    {
+      "id": "P-30054",
+      "datetime": "2026-03-05",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30041",
+      "datetime": "2026-03-08",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30031",
+      "datetime": "2026-03-17",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30087",
+      "datetime": "2026-03-19",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30015",
+      "datetime": "2026-03-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-04-18"
+    },
+    {
+      "id": "P-30026",
+      "datetime": "2026-04-16",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30016",
+      "datetime": "2026-04-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-05-19"
+    },
+    {
+      "id": "P-30083",
+      "datetime": "2026-04-26",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30017",
+      "datetime": "2026-05-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-06-18"
+    },
+    {
+      "id": "P-30084",
+      "datetime": "2026-05-24",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "환불 완료",
+      "usage": "미사용"
+    },
+    {
+      "id": "P-30055",
+      "datetime": "2026-05-25",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30063",
+      "datetime": "2026-05-26",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30044",
+      "datetime": "2026-06-01",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30018",
+      "datetime": "2026-06-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-07-19"
+    },
+    {
+      "id": "P-30023",
+      "datetime": "2026-07-09",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30064",
+      "datetime": "2026-07-18",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30019",
+      "datetime": "2026-07-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-08-18"
+    },
+    {
+      "id": "P-30082",
+      "datetime": "2026-08-01",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30077",
+      "datetime": "2026-08-02",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30028",
+      "datetime": "2026-08-18",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30020",
+      "datetime": "2026-08-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-09-18"
+    },
+    {
+      "id": "P-30091",
+      "datetime": "2026-08-26",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30047",
+      "datetime": "2026-08-30",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30092",
+      "datetime": "2026-09-05",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30096",
+      "datetime": "2026-09-09",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30097",
+      "datetime": "2026-09-11",
+      "product": "다이아 1,000개",
+      "amount_krw": 11000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30066",
+      "datetime": "2026-09-18",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30021",
+      "datetime": "2026-09-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-10-19"
+    },
+    {
+      "id": "P-30037",
+      "datetime": "2026-09-20",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30061",
+      "datetime": "2026-09-20",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30098",
+      "datetime": "2026-09-26",
+      "product": "코스튬 패키지",
+      "amount_krw": 22000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-30072",
+      "datetime": "2026-10-12",
+      "product": "다이아 500개",
+      "amount_krw": 5500,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30088",
+      "datetime": "2026-10-14",
+      "product": "이벤트 뽑기권 10회",
+      "amount_krw": 15000,
+      "status": "승인",
+      "usage": "사용 완료"
+    },
+    {
+      "id": "P-30022",
+      "datetime": "2026-10-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-11-18"
+    },
+    {
+      "id": "P-30056",
+      "datetime": "2026-10-23",
+      "product": "성장 패키지",
+      "amount_krw": 33000,
+      "status": "승인",
+      "usage": "사용 이력 있음"
+    },
+    {
+      "id": "P-48210",
+      "datetime": "2026-11-20",
+      "product": "월정액",
+      "amount_krw": 9900,
+      "status": "승인",
+      "usage": "사용 이력 있음",
+      "valid_until": "2026-12-19"
+    }
+  ],
+  "rewards": [],
+  "sanctions": [],
+  "inquiry_history": [
+    {
+      "ticket_id": "T-6103",
+      "date": "2025-01-24",
+      "topic": "환불 요청",
+      "agent_answer": "미사용 확인되어 P-30030 환불 처리 완료"
+    },
+    {
+      "ticket_id": "T-6120",
+      "date": "2025-02-24",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6138",
+      "date": "2025-02-24",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6122",
+      "date": "2025-02-27",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6129",
+      "date": "2025-03-02",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6146",
+      "date": "2025-03-12",
+      "topic": "로그인 오류",
+      "agent_answer": "앱 재설치 및 캐시 삭제 방법 안내"
+    },
+    {
+      "ticket_id": "T-6145",
+      "date": "2025-04-05",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6112",
+      "date": "2025-04-21",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6121",
+      "date": "2025-06-10",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6139",
+      "date": "2025-06-19",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6133",
+      "date": "2025-06-24",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6125",
+      "date": "2025-07-11",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6149",
+      "date": "2025-07-15",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6102",
+      "date": "2025-07-21",
+      "topic": "환불 요청",
+      "agent_answer": "미사용 확인되어 P-30069 환불 처리 완료"
+    },
+    {
+      "ticket_id": "T-6110",
+      "date": "2025-07-31",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6140",
+      "date": "2025-08-07",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6108",
+      "date": "2025-08-14",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6135",
+      "date": "2025-08-22",
+      "topic": "계정 연동",
+      "agent_answer": "연동 해제 후 재연동 방법 안내"
+    },
+    {
+      "ticket_id": "T-6141",
+      "date": "2025-09-02",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6116",
+      "date": "2025-09-06",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6126",
+      "date": "2025-09-06",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6137",
+      "date": "2025-09-27",
+      "topic": "계정 연동",
+      "agent_answer": "연동 해제 후 재연동 방법 안내"
+    },
+    {
+      "ticket_id": "T-6123",
+      "date": "2025-09-28",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6119",
+      "date": "2025-10-13",
+      "topic": "계정 연동",
+      "agent_answer": "연동 해제 후 재연동 방법 안내"
+    },
+    {
+      "ticket_id": "T-6111",
+      "date": "2025-11-01",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6115",
+      "date": "2025-11-10",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6117",
+      "date": "2025-12-02",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6148",
+      "date": "2025-12-26",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6124",
+      "date": "2026-02-09",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6127",
+      "date": "2026-02-10",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6130",
+      "date": "2026-02-10",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6134",
+      "date": "2026-03-09",
+      "topic": "로그인 오류",
+      "agent_answer": "앱 재설치 및 캐시 삭제 방법 안내"
+    },
+    {
+      "ticket_id": "T-6147",
+      "date": "2026-03-28",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6114",
+      "date": "2026-03-31",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6128",
+      "date": "2026-05-12",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-6101",
+      "date": "2026-05-25",
+      "topic": "환불 요청",
+      "agent_answer": "미사용 확인되어 P-30084 환불 처리 완료"
+    },
+    {
+      "ticket_id": "T-6143",
+      "date": "2026-05-28",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6109",
+      "date": "2026-06-12",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6113",
+      "date": "2026-06-15",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6131",
+      "date": "2026-07-05",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6144",
+      "date": "2026-07-20",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6142",
+      "date": "2026-07-28",
+      "topic": "기기 변경",
+      "agent_answer": "계정 연동 후 기기 변경 방법 안내"
+    },
+    {
+      "ticket_id": "T-6118",
+      "date": "2026-09-14",
+      "topic": "결제 확인",
+      "agent_answer": "결제 내역 정상 승인 확인 안내"
+    },
+    {
+      "ticket_id": "T-6136",
+      "date": "2026-10-14",
+      "topic": "계정 연동",
+      "agent_answer": "연동 해제 후 재연동 방법 안내"
+    },
+    {
+      "ticket_id": "T-6132",
+      "date": "2026-11-02",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    },
+    {
+      "ticket_id": "T-7730",
+      "date": "2026-11-22",
+      "topic": "환불 요청",
+      "agent_answer": "사용 이력이 있어 환불 불가, 대신 잔여 기간 안내"
+    },
+    {
+      "ticket_id": "T-6104",
+      "date": "2026-11-25",
+      "topic": "이벤트 보상 문의",
+      "agent_answer": "이벤트 기간 내 접속 이력 기준으로 지급됨을 안내"
+    },
+    {
+      "ticket_id": "T-6105",
+      "date": "2026-11-28",
+      "topic": "버그 제보",
+      "agent_answer": "재현 경로 확인 후 개발팀 전달 안내"
+    },
+    {
+      "ticket_id": "T-6106",
+      "date": "2026-12-02",
+      "topic": "로그인 오류",
+      "agent_answer": "앱 재설치 및 캐시 삭제 방법 안내"
+    },
+    {
+      "ticket_id": "T-6107",
+      "date": "2026-12-06",
+      "topic": "닉네임 변경",
+      "agent_answer": "닉네임 변경권 사용 방법 안내"
+    }
+  ],
+  "refunds": [
+    {
+      "payment_id": "P-30084",
+      "date": "2026-05-26"
+    },
+    {
+      "payment_id": "P-30069",
+      "date": "2025-07-22"
+    },
+    {
+      "payment_id": "P-30030",
+      "date": "2025-01-25"
+    }
+  ]
+}

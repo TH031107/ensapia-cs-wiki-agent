@@ -1,0 +1,23 @@
+{
+  "uid": "20871",
+  "as_of": "2026-12-10",
+  "open_items": [
+    {
+      "id": "R-9921",
+      "branch": "rewards",
+      "what": "다이아 300 미수령 (보관 만료 2026-12-11)"
+    }
+  ],
+  "recent_guidance": [],
+  "counts": {
+    "payments": 0,
+    "inquiries": 0,
+    "rewards": 1,
+    "sanctions": 0
+  },
+  "other": {
+    "login_activity": {
+      "logins_since_2026-12-04": 2
+    }
+  }
+}

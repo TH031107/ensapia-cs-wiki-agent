@@ -1,0 +1,28 @@
+{
+  "uid": "44120",
+  "as_of": "2026-12-10",
+  "open_items": [
+    {
+      "id": "S-1388",
+      "branch": "sanctions",
+      "what": "7일 이용 제한 진행 중 (해제 예정 2026-12-15)"
+    }
+  ],
+  "recent_guidance": [
+    {
+      "ticket_id": "T-6011",
+      "date": "2026-10-16",
+      "topic": "경고 관련 문의",
+      "agent_answer": null
+    }
+  ],
+  "counts": {
+    "payments": 0,
+    "inquiries": 1,
+    "rewards": 0,
+    "sanctions": 2
+  },
+  "other": {
+    "appeals": []
+  }
+}

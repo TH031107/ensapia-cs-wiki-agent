@@ -1,0 +1,22 @@
+{
+  "uid": "50388",
+  "branches": {
+    "payments": [
+      {
+        "id": "P-53001",
+        "date": "2026-12-01",
+        "name": "다이아 1,000개",
+        "file": "payments/P-53001.json"
+      },
+      {
+        "id": "P-53560",
+        "date": "2026-12-04",
+        "name": "코스튬 패키지",
+        "file": "payments/P-53560.json"
+      }
+    ],
+    "inquiries": [],
+    "rewards": [],
+    "sanctions": []
+  }
+}
