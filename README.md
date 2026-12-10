@@ -2,6 +2,7 @@
 
 - **데모 (저장된 실행 결과 뷰어)**: https://th031107.github.io/ensapia-cs-wiki-agent/
   - 문의 5건 × 2회 실제 실행 결과를 검색 → 분류 → 초안 → 검사 → 검수 카드 순서로 볼 수 있습니다. 페이지는 LLM을 호출하지 않으며, 실시간 실행은 `node demo.js`로 합니다.
+- **소개 자료 (PDF, 11장)**: [docs/project-intro.pdf](docs/project-intro.pdf)
 - **시연 영상**: https://youtu.be/2A1TEnkAgpY
   - 시연 영상의 실행 결과: [`results/video_run/C003.json`](results/video_run/C003.json) (영상에 녹화된 `node demo.js C003` 실제 실행)
 
